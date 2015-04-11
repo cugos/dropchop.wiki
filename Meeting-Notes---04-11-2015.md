@@ -1,5 +1,3 @@
-## Overview
-
 This was the first meeting between @alukach, @thebigspoon, and @svmatthews concerning the overall architecture of Drop-n-Chop. Between some recent pull requests we have encountered multiple ways to structure the project and realized a decision should be made sooner than later in order for us to continue moving forward.
 
 The decision came down to two major forks. 
