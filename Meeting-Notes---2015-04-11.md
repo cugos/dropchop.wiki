@@ -5,7 +5,7 @@
 
 ## Milestone:
 
-Create milestone: (0.1 or 1.0?)
+Create milestone: _(0.1 or 1.0?)_
 
 - Support all currently advertised features (those listed in dropdown)
 - Create tests
