@@ -1,6 +1,3 @@
-# Notes
-
-
 ## General Design Goals
 
 Data first GIS vs Operation first GIS
