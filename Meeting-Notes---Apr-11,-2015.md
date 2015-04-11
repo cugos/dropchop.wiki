@@ -1,6 +1,6 @@
 ## General Design Goals
 
-Data first GIS vs Operation first GIS
+**Data first GIS rather than Operation first GIS**: The data should dictate which operations are available, rather than selecting data within an operation contextual window. 
 
 
 ## Milestone:
