@@ -1,3 +1,14 @@
+## Overview
+
+This was the first meeting between @alukach, @thebigspoon, and @svmatthews concerning the overall architecture of Drop-n-Chop. Between some recent pull requests we have encountered multiple ways to structure the project and realized a decision should be made sooner than later in order for us to continue moving forward.
+
+The decision came down to two major forks. 
+
+1. using Browserify and rolling our own utility functions, event handlers, selection processes, and working on the interaction between our application and the Leaflet `L.Map` object.
+1. Using Leaflet as our main framework. There was confusion between the idea of making this project a combination of "plugins" on top of Leaflet, but the real intention for this is to use the framework components that Leaflet comes with and expand upon them when needed.
+
+In the end, we are choosing to go with **number 2** by extending the `L.Class` functionality in the Leaflet codebase. This way we have direct access to the inheritance chain and utilities/mixins Leaflet provides. The `master` branch has been updated from the `leaflet-plugin` branch and we will begin moving forward! Below are the notes from @alukach.
+
 ## General Design Goals
 
 **Data first GIS rather than Operation first GIS**: The data should dictate which operations are available, rather than selecting data within an operation contextual window. 
