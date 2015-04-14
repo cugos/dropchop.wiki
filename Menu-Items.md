@@ -1,0 +1,1 @@
+Documentation about menu item architecture and how to add new ones (including geo-processing menu items). Originally from [pull request #30](https://github.com/cugos/drop-n-chop/pull/30)
