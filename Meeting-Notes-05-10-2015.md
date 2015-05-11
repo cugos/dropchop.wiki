@@ -37,7 +37,8 @@ On-boarding sub-track
 * what am I doing?
 * what if someone has a PC? what if they are running Linux? EFFFFFF.
 
-Some practice
+##Some practice
+
 **What is dnc?** Drop-n-chop is an open source project that explores the possibility of executing spatial data operations in the browser.
 
 **No, but what IS dnc?** It is a javascript application that allows users to upload their spatial data, edit and execute spatial operations on their data, and download as new files.
