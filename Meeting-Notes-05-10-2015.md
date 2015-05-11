@@ -36,3 +36,18 @@ On-boarding sub-track
 * what is terminal
 * what am I doing?
 * what if someone has a PC? what if they are running Linux? EFFFFFF.
+
+Some practice
+**What is dnc?** Drop-n-chop is an open source project that explores the possibility of executing spatial data operations in the browser.
+
+**No, but what IS dnc?** It is a javascript application that allows users to upload their spatial data, edit and execute spatial operations on their data, and download as new files.
+
+**Does it have a map view? What formats can be uploaded?** Users can upload all file types (such as shapefiles, geojson, and topojson). Geometries are visualized in a web map.
+
+**What kind of spatial operations can it run?** Currently, all spatial operations are based on Turf.js, a javascript geometry editing library. Some of the geographic operations available are unions, buffers, interpolation, and ______.
+
+**Can I edit attributes?** Editing data attributes is possible through the (newly named) attribute editor machine. This allows you to bulk edit data as well as filter for specific properties.
+
+**What does it do *right now*?** The current state of the project is mostly non-functional. Users are able to upload geojson files and execute a small number of geoprocessing tasks to make new layers.
+
+**How does dnc work?** DNC is constructed with a couple important javascript libraries. Mapbox.js and Turf.js power the mapping functionality. Mapbox.js is built on Leaflet.js, which powers how the application responds to user interactions.
