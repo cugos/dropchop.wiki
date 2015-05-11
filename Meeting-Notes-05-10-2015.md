@@ -26,6 +26,7 @@ Some things:
 * save your work
 * user stories / user cases
 * write all the tests (@daguar agrees)
+* research (i.e. what is already out there?)
 
 Some other ideas:
 * build a quick one-page index file for testing how to work with turf operations (will allow people to write small amounts of code for putting into DNC
