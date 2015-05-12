@@ -9,7 +9,7 @@ Some things:
 * Changelog! Make it a file so every time someone changes something it gets recorded. https://github.com/mapbox/mapbox.js/blob/mb-pages/CHANGELOG.md
 * Contributing. Here's a good example of very explicit contribution notes from Maki  https://github.com/mapbox/maki/blob/mb-pages/CONTRIBUTING.md. Another from mapbox.js for adding examples: https://github.com/mapbox/mapbox.js/blob/mb-pages/DOCUMENTING.md
 
-"What can I contribute?"
+## What can I contribute?
 * how do I add an operator?
 * change layer order
 * icon set for GIS things
