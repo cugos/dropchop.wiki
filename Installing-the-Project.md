@@ -1,4 +1,6 @@
-To run this project on your computer
+**TODO: Write Instructions for PC/Linux**
+
+To run this project on Mac:
 
 1. **Node & `npm`** - please start by installing [Node](https://nodejs.org/) from their website package. This includes `npm` (Node Package Manager)
 1. **Git** - install [Git](http://git-scm.com/), our version control language that allows us to record a history of every change made to the code base.
