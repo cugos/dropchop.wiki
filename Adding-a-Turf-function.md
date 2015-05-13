@@ -17,14 +17,16 @@ buffer: {
             name: 'distance',
             description: 'Distance to draw the buffer.',
             type: 'number',
-            default: 10
+            default: 10,
+            createsLayer: true
         },
         {
             name: 'unit',
             type: 'select',
             description: '',
             options: ['miles', 'feet', 'kilometers', 'meters', 'degrees'],
-            default: 'miles'
+            default: 'miles',
+            createsLayer: true
         }
     ]
 },
