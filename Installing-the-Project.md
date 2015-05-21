@@ -6,8 +6,9 @@ To run this project on Mac:
 1. **Git** - install [Git](http://git-scm.com/), our version control language that allows us to record a history of every change made to the code base.
 1. **Fork** the project on github into your own repository.
 1. **Clone project** - open terminal and navigation (`cd`) to where you want the project to exist in your computer. Then grab the URL to clone your forked version of the project and run `git clone https://github.com/YOUR-USERNAME/drop-n-chop.git`. Once that has successfully been created, you can `cd drop-n-chop` to the directory.
-1. **Initialize dependencies** by running `npm install` (this may require `sudo npm install` to access your admin root). This will install all of the necessary projects 
-1. **Grunt / Build your project** - [Grunt](http://gruntjs.com/) is the task manager that allows us to run special operations to our code base before we load the page. Things like javascript minification, SASS building, and testing, run through this task. To build your project, enter `grunt` into your terminal and watch the magic happen. You should see something like this:
+1. **Initialize dependencies** by running `npm install` (this may require `sudo npm install` for the proper permissions). This will install all of the necessary dependencies. 
+1. **Grunt** - since we'll be using the `grunt` command from here on out, we need to install the package globally to your system. Doing this via `npm install -g grunt-cli` should do the trick.
+1. **Build your project** - [Grunt](http://gruntjs.com/) is the task manager that allows us to run special operations to our code base before we load the page. Things like javascript minification, SASS building, and testing, run through this task. To build your project, enter `grunt` into your terminal and watch the magic happen. You should see something like this:
 
 ```
 Running "jshint:files" (jshint) task
