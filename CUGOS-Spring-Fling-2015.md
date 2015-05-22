@@ -1,1 +1,0 @@
-Preparing for the 2015 Spring Fling hosted by CUGOS. Here we will take notes to talk about the different groups, as well as document the learnings and ideas throughout the day.
