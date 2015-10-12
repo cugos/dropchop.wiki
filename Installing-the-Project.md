@@ -1,6 +1,4 @@
-**TODO: Write Instructions for PC/Linux**
-
-To run this project on Mac:
+These install instructions have only been tested on Mac. Please let us know if you have any issues installing on other platforms [here](https://github.com/cugos/dropchop/issues/94).
 
 1. **Node & `npm`** - please start by installing [Node](https://nodejs.org/) from their website package. This includes `npm` (Node Package Manager)
 1. **Git** - install [Git](http://git-scm.com/), our version control language that allows us to record a history of every change made to the code base.
