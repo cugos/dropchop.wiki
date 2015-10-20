@@ -2,6 +2,7 @@
 
 * FEATURE: Upload shapefiles! (via [@jczaplew](https://github.com/jczaplew))
 * FEATURE: error utility, `dc.util.error(message)`
+* FEATURE: enabled "sticky" option on `dc.notify()` so the user needs to close the notification instead of it disappearing automatically
 * BUG: show all overpass tag properties as top-level properties in the geojson, [#185](https://github.com/cugos/dropchop/issues/185)
 * BUG: fix some linting issues, [#199](https://github.com/cugos/dropchop/issues/199)
 * BUG: State preservation with URL-loaded layers (via [@jczaplew](https://github.com/jczaplew))
