@@ -6,4 +6,4 @@ The image above should be green, which signifies that the tests and deployment h
 
 ### How do I get codeship to work?
 
-The really neat thing about codeship is that it runs on every pull request, no matter what. What we've done is set it up that when someone merges a branch into `master` codeship detects this and runs automatically. Pushing to `master` leads to a direct push to the `gh-pages` branch with you needing to do a thing.
+The really neat thing about codeship is that it runs on every pull request, no matter what. What we've done is set it up that when someone merges a branch into `master` codeship detects this and runs automatically. Pushing to `master` leads to a direct push to the `gh-pages` branch without you needing to do a thing.
