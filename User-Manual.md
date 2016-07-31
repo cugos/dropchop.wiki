@@ -6,9 +6,6 @@
     * [ArcGIS Server Feature Service](#arcgis-server-feature-service)
     * [User Location](#user-location)
 * [Exporting Data](#exporting-data)
-    * [GeoJSON](#geojson)
-    * [TopoJSON](#topojson)
-    * [Shapefile](#shapefile)
 * [Keyboard Shortcuts](#keyboard-shortcuts)
 
 ### Adding Data
