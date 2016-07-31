@@ -80,11 +80,9 @@ Select the green :heavy_plus_sign: button and choose `add your location as a lay
 
 ### Exporting Data
 
-#### GeoJSON
+Layers can be exported as GeoJSON, TopoJSON, or Shapefiles. *Shapefile export is relatively limited, due to incomplete dependencies.*
 
-#### TopoJSON
-
-#### Shapefile
+![dropchop-export](https://cloud.githubusercontent.com/assets/1943001/17278075/583f0dc8-5721-11e6-8cda-f3b5a9752dcc.gif)
 
 ### Keyboard Shortcuts
 
